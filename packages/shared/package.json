@@ -1,0 +1,46 @@
+{
+	"name": "@carte-diem/shared",
+	"version": "0.0.1",
+	"type": "module",
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.mjs",
+	"types": "dist/index.d.ts",
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "tsup",
+		"dev": "tsup --watch",
+		"format": "prettier --format",
+		"lint": "eslint ."
+	},
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js",
+			"require": "./dist/index.cjs"
+		},
+		"./enums": {
+			"types": "./dist/enums/index.d.ts",
+			"import": "./dist/enums/index.js",
+			"require": "./dist/enums/index.cjs"
+		}
+	},
+	"typesVersions": {
+		"*": {
+			".": [
+				"dist/index.d.ts"
+			],
+			"enums": [
+				"dist/enums/index.d.ts"
+			]
+		}
+	},
+	"dependencies": {
+		"zod": "^3.23.8"
+	},
+	"devDependencies": {
+		"typeorm": "^0.3.26",
+		"typescript": "^5"
+	}
+}

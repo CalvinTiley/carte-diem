@@ -1,0 +1,46 @@
+{
+	"name": "@carte-diem/contracts",
+	"version": "0.0.1",
+	"type": "module",
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.mjs",
+	"types": "dist/index.d.ts",
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "tsup",
+		"dev": "tsup --watch",
+		"format": "prettier --format",
+		"lint": "eslint ."
+	},
+	"exports": {
+		".": {
+			"import": "./dist/index.js",
+			"require": "./dist/index.cjs",
+			"types": "./dist/index.d.ts"
+		},
+		"./constants": {
+			"import": "./dist/constants/index.js",
+			"require": "./dist/constants/index.cjs",
+			"types": "./dist/constants/index.d.ts"
+		},
+		"./enums": {
+			"import": "./dist/enums/index.js",
+			"require": "./dist/enums/index.cjs",
+			"types": "./dist/enums/index.d.ts"
+		},
+		"./schemas": {
+			"import": "./dist/schemas/index.js",
+			"require": "./dist/schemas/index.cjs",
+			"types": "./dist/schemas/index.d.ts"
+		}
+	},
+	"dependencies": {
+		"zod": "^3.23.8"
+	},
+	"devDependencies": {
+		"typeorm": "^0.3.26",
+		"typescript": "^5"
+	}
+}
