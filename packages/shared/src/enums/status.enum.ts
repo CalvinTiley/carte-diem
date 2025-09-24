@@ -1,6 +1,6 @@
 export enum Status {
-    Failed = "FAILED",
     Fulfilled = "FULFILLED",
+    Failed = "FAILED",
     Paid = "PAID",
     Placed = "PLACED",
 }

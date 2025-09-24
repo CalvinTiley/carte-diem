@@ -14,16 +14,22 @@
         "check-types": "turbo run check-types"
     },
     "devDependencies": {
+        "@babel/plugin-syntax-decorators": "^7.27.1",
+        "@eslint/js": "^9.18.0",
         "@trivago/prettier-plugin-sort-imports": "^5.2.2",
+        "@types/jest": "^30.0.0",
         "@types/node": "^24.3.3",
         "@typescript-eslint/eslint-plugin": "^8.43.0",
         "@typescript-eslint/parser": "^8.43.0",
         "eslint": "^9.35.0",
         "eslint-plugin-perfectionist": "^4.15.0",
+        "globals": "^16.0.0",
+        "jiti": "^2.6.0",
         "prettier": "^3.6.2",
         "tsup": "^8.5.0",
         "turbo": "^2.5.6",
-        "typescript": "5.9.2"
+        "typescript": "5.9.2",
+        "typescript-eslint": "^8.20.0"
     },
     "packageManager": "pnpm@9.0.0",
     "engines": {

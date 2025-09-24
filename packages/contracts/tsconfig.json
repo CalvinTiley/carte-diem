@@ -1,5 +1,5 @@
 {
-    "extends": "../../config/tsconfig.package.json",
+    "extends": "../../config/tsconfig/tsconfig.packages.json",
     "include": ["src"],
     "exclude": ["dist", "node_modules"]
 }
